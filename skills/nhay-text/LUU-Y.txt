@@ -1,0 +1,2 @@
+LUU Y: 3 file am thanh (chu-chinh.mp3, nhac-1107.mp3, pac.mp3) KHONG kem theo vi ly do giay phep.
+Neu can, tu them file am thanh cua ban vao thu muc assets/ voi dung ten tren.
