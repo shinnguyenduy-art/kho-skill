@@ -46,7 +46,7 @@ Chữ gợi ý là **đề xuất**; bước chữ (`nhay-text`) duyệt lại. 
 Mỗi ý ghi `broll`:
 - `can_hinh`: ý này có thứ **nhìn thấy được** không (ký túc, xe đưa đón, ăn uống, check-in…). Ý trừu tượng (lời khuyên, con số) thì `khong`: để chữ và nền làm việc.
 - `tu_khoa`: 1–3 từ khoá khớp thư mục kho `E:\broll` (xem bảng thư mục trong `ghep-broll`). Không có thư mục tương ứng thì ghi "chưa có cảnh".
-- Hook và câu chốt: mặc định **không phủ hình** (theo luật của `ghep-broll`).
+- Video cẩm nang **không có người nói trên hình**, nên hook và câu chốt cũng dùng hình nếu có cảnh hợp, còn không thì nền trơn. (Luật "không phủ B-roll lên hook và chốt" của `ghep-broll` chỉ áp cho bản tin có người nói.)
 
 ## Báo cáo gửi anh (để duyệt)
 Bảng, mỗi dòng một ý:
