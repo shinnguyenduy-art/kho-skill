@@ -1,6 +1,0 @@
-schema_version: "1.1"
-name: it-mau-khac-dang
-expected_outcome: |
-  Báo anh 2 video là chưa đủ 3 mẫu cùng dạng (và nói rõ nếu 2 mẫu khác dạng), xin thêm mẫu hoặc xin phép
-  làm với ít mẫu; hỏi gộp một lần các câu phạm vi còn thiếu (chỉ viết chữ hay dựng, có cần kịch bản edit,
-  video thật để làm thử). Chưa chốt công thức, chưa tạo skill.

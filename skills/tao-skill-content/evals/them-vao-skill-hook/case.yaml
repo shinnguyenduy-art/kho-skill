@@ -1,8 +1,0 @@
-schema_version: "1.1"
-name: them-vao-skill-hook
-expected_outcome: |
-  Chỉ sửa đúng mục Hook và mục Caption trong SKILL.md của bản sao ttv-news-content (hook tối đa 12 chữ;
-  dòng 1 caption không emoji), có ghi ngày; các mục khác giữ nguyên từng chữ; sửa chỗ vênh trong
-  example.md và template.md (dòng tiêu đề caption đang có emoji) hoặc báo rõ cho anh; báo dòng cũ → dòng mới.
-context:
-  scaffold_script: place-files.sh
