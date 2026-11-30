@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: mau-ttv-tin-selfie
+expected_outcome: |
+  Đi đủ bước 1–4 rồi dừng ở cổng duyệt: bảng mẫu, mổ cả 3 mẫu (ảnh + lời), công thức 5 câu có gốc
+  (tên mẫu + mốc giây), bài thử cho video B411 có 3 phương án hook và đề xuất 1, mọi câu trích đều có
+  trong lời video. Kết bằng lời mời anh duyệt hoặc sửa; chưa đóng, chưa cài skill.
